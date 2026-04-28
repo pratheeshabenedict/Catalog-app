@@ -1,0 +1,90 @@
+/* Satoshi font via CDN */
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*Base resets*/
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-surface text-ink font-sans;
+    min-height: 100dvh;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+}
+
+/*  Utility layer  */
+@layer utilities {
+  /* Smooth image loading fade */
+  .img-fade {
+    transition: opacity 0.3s ease;
+  }
+  .img-fade[data-loaded="true"] {
+    opacity: 1;
+  }
+  .img-fade[data-loaded="false"] {
+    opacity: 0;
+  }
+
+  /* Horizontal scroll row, hide scrollbar */
+  .scroll-row {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scroll-row::-webkit-scrollbar {
+    display: none;
+  }
+  .scroll-row > * {
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+
+  /* Page max-width wrapper */
+  .page-wrap {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/*  Component layer  */
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white text-sm font-medium
+           hover:bg-accent-hover transition-colors duration-150 cursor-pointer;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl text-ink-secondary text-sm font-medium
+           hover:bg-border hover:text-ink transition-colors duration-150 cursor-pointer;
+  }
+
+  .card-base {
+    @apply bg-surface-raised border border-border rounded-2xl shadow-card
+           transition-shadow duration-200 hover:shadow-card-hover;
+  }
+}
