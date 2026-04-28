@@ -1,11 +1,11 @@
 import { getCategoryMeta } from "../../utils/categoryMeta";
 
 const colorMap = {
-  cars:      "text-cars",
-  bikes:     "text-bikes",
-  phones:    "text-phones",
+  cars: "text-cars",
+  bikes: "text-bikes",
+  phones: "text-phones",
   computers: "text-computers",
-  accent:    "text-accent",
+  accent: "text-accent",
 };
 
 export default function SectionHeader({ category, itemCount }) {
@@ -14,7 +14,7 @@ export default function SectionHeader({ category, itemCount }) {
 
   return (
     <div className="flex items-end justify-between mb-5">
-      {/* Left — icon + title + description */}
+      {/* Left - icon + title + description */}
       <div className="flex items-center gap-3">
         <div
           className={`
@@ -36,7 +36,7 @@ export default function SectionHeader({ category, itemCount }) {
         </div>
       </div>
 
-      {/* Right — item count pill */}
+      {/* Right - item count pill */}
       <span className="text-xs font-medium text-ink-muted bg-border px-2.5 py-1 rounded-full">
         {itemCount} {itemCount === 1 ? "item" : "items"}
       </span>

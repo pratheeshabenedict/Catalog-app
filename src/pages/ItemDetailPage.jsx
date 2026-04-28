@@ -59,7 +59,7 @@ export default function ItemDetailPage() {
             <div className="page-wrap pt-6 sm:pt-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 xl:gap-16">
 
-                    {/* ── LEFT — Image ─────────────────────────── */}
+                    {/* ── LEFT - Image ─────────────────────────── */}
                     <div className="w-full">
                         <div
                             className={`
@@ -111,7 +111,7 @@ export default function ItemDetailPage() {
                         </button>
                     </div>
 
-                    {/* ── RIGHT — Details ──────────────────────── */}
+                    {/* ── RIGHT - Details ──────────────────────── */}
                     <div className="flex flex-col">
 
                         {/* Header */}
@@ -120,7 +120,7 @@ export default function ItemDetailPage() {
                                 <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-ink leading-tight">
                                     {item.itemname}
                                 </h1>
-                                {/* Back button — desktop only */}
+                                {/* Back button - desktop only */}
                                 <button
                                     onClick={() => navigate(-1)}
                                     className="btn-ghost hidden lg:inline-flex flex-shrink-0 mt-1"
@@ -145,7 +145,7 @@ export default function ItemDetailPage() {
                             Specifications
                         </h2>
 
-                        {/* Props list — all itemprops rendered dynamically */}
+                        {/* Props list - all itemprops rendered dynamically */}
                         <div className="flex flex-col gap-2">
                             {item.itemprops.map((prop, index) => (
                                 <PropRow

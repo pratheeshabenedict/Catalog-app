@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 import CategorySection from "../components/catalog/CategorySection";
 import { groupByCategory } from "../utils/helpers";
 
-const grouped = groupByCategory(); 
+const grouped = groupByCategory();
 
 export default function HomePage() {
     const location = useLocation();
@@ -18,7 +18,7 @@ export default function HomePage() {
                     behavior: "smooth",
                     block: "start",
                 });
-            }, 100); 
+            }, 100);
         }
     }, [location.state]);
 
@@ -42,7 +42,7 @@ export default function HomePage() {
                         </h1>
 
                         <p className="text-sm sm:text-base text-ink-secondary leading-relaxed max-w-xl">
-                            Cars, bikes, phones, and computers — all in a single catalog.
+                            Cars, bikes, phones, and computers - all in a single catalog.
                             Click any item to explore its full specifications.
                         </p>
 
